@@ -1,0 +1,26 @@
+{
+  "culture": "japanese_kasuri",
+  "structure": {
+    "mode": "bands",
+    "kasuri": true
+  },
+  "palette": {
+    "scheme": "indigo_ikasuri"
+  },
+  "motifs": [],
+  "mappings": {
+    "sentiment.polarity->angleBias": {
+      "k": 0.4
+    },
+    "sentiment.magnitude->beat": {
+      "tight": [
+        0.55,
+        0.95
+      ],
+      "loose": [
+        0.25,
+        0.55
+      ]
+    }
+  }
+}

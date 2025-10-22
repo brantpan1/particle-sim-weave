@@ -1,0 +1,1 @@
+{"root":["./vite.config.ts","./src/App.tsx","./src/main.tsx","./src/utils/nlp.ts","./src/weaving/FlowField.ts","./src/weaving/ParticleSim.tsx","./src/weaving/profileLoader.ts","./src/weaving/store.ts"],"version":"5.6.3"}

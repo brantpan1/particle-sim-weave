@@ -1,0 +1,60 @@
+{
+  "culture": "chinese_brocade",
+  "structure": {
+    "mode": "field",
+    "tile": "brocade"
+  },
+  "palette": {
+    "scheme": "brocade_auspicious"
+  },
+  "motifs": [
+    {
+      "name": "moon",
+      "trigger": [
+        "moon",
+        "\u6708"
+      ],
+      "scale": [
+        0.8,
+        1.4
+      ]
+    },
+    {
+      "name": "rabbit",
+      "trigger": [
+        "rabbit",
+        "\u7389\u5154"
+      ],
+      "scale": [
+        0.8,
+        1.2
+      ]
+    },
+    {
+      "name": "osmanthus",
+      "trigger": [
+        "osmanthus",
+        "\u6842\u82b1"
+      ],
+      "scale": [
+        0.9,
+        1.3
+      ]
+    }
+  ],
+  "mappings": {
+    "sentiment.polarity->angleBias": {
+      "k": 0.5
+    },
+    "sentiment.magnitude->beat": {
+      "tight": [
+        0.65,
+        1.0
+      ],
+      "loose": [
+        0.25,
+        0.6
+      ]
+    }
+  }
+}

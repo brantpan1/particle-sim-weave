@@ -1,0 +1,63 @@
+{
+  "culture": "akan_kente",
+  "structure": {
+    "mode": "strips",
+    "stripWidth": [
+      24,
+      64
+    ],
+    "joinSeams": true
+  },
+  "palette": {
+    "scheme": "kente_vibrant"
+  },
+  "motifs": [
+    {
+      "name": "checker",
+      "trigger": [
+        "proverb",
+        "wisdom"
+      ],
+      "scale": [
+        0.8,
+        1.2
+      ],
+      "cooldown": 3
+    },
+    {
+      "name": "step",
+      "trigger": [
+        "journey",
+        "change"
+      ],
+      "scale": [
+        1.0,
+        1.6
+      ]
+    }
+  ],
+  "mappings": {
+    "sentiment.polarity->angleBias": {
+      "k": 0.6
+    },
+    "sentiment.magnitude->beat": {
+      "tight": [
+        0.6,
+        1.0
+      ],
+      "loose": [
+        0.2,
+        0.6
+      ]
+    },
+    "frequency->stripeThickness": {
+      "min": 2,
+      "max": 18
+    },
+    "topicShift->paletteSwap": true
+  },
+  "constraints": {
+    "avoidSacred": true,
+    "maxMotifDensityPerStrip": 0.15
+  }
+}
